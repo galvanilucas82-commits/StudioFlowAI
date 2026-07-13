@@ -1,0 +1,27 @@
+STUDIOFLOW AI — PUBLICAÇÃO DE TESTE
+
+Este pacote está preparado para publicar pelo GitHub + Vercel.
+Não abra o index.html diretamente pelo Windows.
+
+PASSO 1 — GitHub
+1. Entre em github.com.
+2. Clique em New repository.
+3. Nome: StudioFlowAI
+4. Selecione Private.
+5. Clique em Create repository.
+6. Envie o link do repositório na conversa.
+
+PASSO 2 — GitHub Desktop
+1. Extraia este ZIP.
+2. No GitHub Desktop, use File > Add local repository.
+3. Selecione esta pasta.
+4. Publique no repositório StudioFlowAI.
+
+PASSO 3 — Vercel
+Depois o repositório será importado no Vercel. O Vercel reconhecerá Vite automaticamente:
+- Build command: npm run build
+- Output directory: dist
+
+IMPORTANTE
+O banco online Supabase e o login real serão conectados em uma etapa seguinte.
+Esta publicação inicial é um ambiente de demonstração da interface.
